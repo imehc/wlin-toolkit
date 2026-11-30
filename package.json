@@ -19,7 +19,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.6",
     "astro": "^7.4.13",
-    "daisyui": "^5.8.2",
+    "daisyui": "^5.8.3",
     "rimraf": "^6.1.4",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
